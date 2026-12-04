@@ -1,0 +1,20 @@
+services:
+  tivrin-job-alerts:
+    build: .
+    restart: unless-stopped
+    environment:
+      TIVRIN_TOPIC: ${TIVRIN_TOPIC:-remote}
+      TIVRIN_LIMIT: ${TIVRIN_LIMIT:-8}
+      TIVRIN_INTERVAL_SEC: ${TIVRIN_INTERVAL_SEC:-3600}
+      TIVRIN_QUERY: ${TIVRIN_QUERY:-}
+      TIVRIN_ONLY_WITH_PAY: ${TIVRIN_ONLY_WITH_PAY:-0}
+      DISCORD_WEBHOOK_URL: ${DISCORD_WEBHOOK_URL:-}
+      SLACK_WEBHOOK_URL: ${SLACK_WEBHOOK_URL:-}
+      TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN:-}
+      TELEGRAM_CHAT_ID: ${TELEGRAM_CHAT_ID:-}
+      GENERIC_WEBHOOK_URL: ${GENERIC_WEBHOOK_URL:-}
+    volumes:
+      - tivrin_bot_state:/data
+
+volumes:
+  tivrin_bot_state:

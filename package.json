@@ -1,0 +1,35 @@
+{
+  "name": "tivrin-job-alerts-bot",
+  "version": "1.0.0",
+  "description": "Open-source Discord, Slack, Telegram & Webhook live job-alert bot powered by Tivrin RSS/JSON feeds and public MCP (zero API keys required).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://tivrin.com/widgets",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tivrin/tivrin-job-alerts-bot.git"
+  },
+  "bin": {
+    "tivrin-alerts": "./src/bot.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/bot.mjs",
+    "dry-run": "node src/bot.mjs --dry-run",
+    "test": "node test/e2e.mjs"
+  },
+  "keywords": [
+    "tivrin",
+    "job-alerts",
+    "discord-bot",
+    "slack-bot",
+    "telegram-bot",
+    "rss",
+    "mcp",
+    "webhooks",
+    "jobs",
+    "remote-jobs"
+  ]
+}
