@@ -12,7 +12,7 @@
 
 **Zero-dependency Discord, Slack, Telegram & Webhook live job-alert bot powered by Tivrin's public RSS/JSON feeds and Streamable HTTP MCP server.**
 
-Stream fresh, verified direct-employer roles from [**Tivrin**](https://tivrin.com) (**600,000+ open opportunities across 33,000+ employers**) straight into your developer community, campus Discord, Slack workspace, Telegram channel, or n8n/Zapier automation — zero Tivrin API key required.
+Stream fresh, verified direct-employer roles from [**Tivrin**](https://tivrin.com) (**465,000+ open roles across 34,000+ employers in 21+ global markets**) straight into your developer community, campus Discord, Slack workspace, Telegram channel, or n8n/Zapier automation — zero Tivrin API key required.
 
 <p>
   <a href="https://github.com/Tivrin/tivrin-job-alerts-bot/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Tivrin/tivrin-job-alerts-bot/ci.yml?label=Live%20E2E%20CI&style=for-the-badge" alt="CI Status" /></a>
@@ -27,7 +27,7 @@ Stream fresh, verified direct-employer roles from [**Tivrin**](https://tivrin.co
 ## Features
 
 - **Zero External Dependencies:** Pure Node.js 20+ ESM — installs instantly with zero `npm install` bloat.
-- **Dual Live Data Sources (Zero Auth):** Pulls directly from Tivrin's public JSON Feed (`https://tivrin.com/feeds/rss/<topic>.json`) with seamless fallback to Tivrin's public Streamable HTTP MCP server (`https://tivrin.com/mcp/public`).
+- **Dual Live Data Sources (Zero Auth):** Pulls directly from Tivrin's public JSON Feed (`https://tivrin.com/feeds/rss/<topic>.json`) with seamless fallback to Tivrin's public Streamable HTTP MCP server ([`https://tivrin.com/mcp/public`](https://tivrin.com/mcp/public)).
 - **11 Built-In Topics & Presets:** All 8 RSS/JSON feeds (`remote`, `tech`, `ai-ml`, `finance`, `freshers`, `internships`, `gulf`, `global`) PLUS 3 high-transparency MCP presets (`core-engineering`, `healthcare-pharma`, `apprenticeships`), with optional keyword (`TIVRIN_QUERY`) and stated-pay-only (`TIVRIN_ONLY_WITH_PAY=1`) filtering.
 - **4 Output Targets Simultaneously:** Discord Rich Embeds, Slack Block Kit, Telegram Bot HTML, and Generic JSON Webhooks (n8n, Make, Zapier, custom APIs).
 - **Built-In Deduplication:** Persists seen job IDs in `.tivrin-seen.json` so your community never receives duplicate alerts.
@@ -113,8 +113,8 @@ Subscribe directly in Slack (`/feed subscribe`), Feedly, Inoreader, or any RSS c
 
 ## Built by Tivrin
 
-- **Website:** [tivrin.com](https://tivrin.com) · **Embeddable Widgets & Feeds:** [tivrin.com/widgets](https://tivrin.com/widgets)
-- **1-Click Auto-Apply Extension:** [AI Job Copilot by Tivrin (Chrome Web Store)](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo)
+- **Website:** [tivrin.com](https://tivrin.com) · **Embeddable Widgets & Feeds:** [tivrin.com/widgets](https://tivrin.com/widgets) · **2026 Hiring Pulse Report:** [tivrin.com/reports/hiring-pulse-2026](https://tivrin.com/reports/hiring-pulse-2026)
+- **1-Click Auto-Apply Extension & Apps:** [Browser Extension](https://tivrin.com/extension) · [Download Desktop & Mobile Apps](https://tivrin.com/download) · [Chrome Web Store](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo)
 - **More Open Source:** [Tivrin MCP Server](https://github.com/Tivrin/tivrin-mcp-server) · [Tivrin Embed Widgets](https://github.com/Tivrin/tivrin-embed-widgets) · [Global Salary Benchmarks 2026](https://github.com/Tivrin/global-salary-benchmarks-2026)
 
 MIT License © 2026 [Tivrin](https://tivrin.com)
