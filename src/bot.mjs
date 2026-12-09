@@ -195,7 +195,7 @@ export function buildDiscordPayload(topic, jobs) {
         title: `Live Verified Jobs — ${topic.toUpperCase()}`,
         url: `${SITE}/jobs`,
         color: 16436245,
-        description: `Fresh direct career-site roles via **Tivrin** (465,000+ open roles across 34,000+ employers in 21+ global markets).`,
+        description: `Fresh direct career-site roles via **Tivrin** (500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets).`,
         fields: jobs.slice(0, 10).map((j) => ({
           name: `${j.employer} — ${j.title}`.slice(0, 256),
           value: `${j.location}${j.pay ? ` · **${j.pay}**` : ""} · [Apply in 1 Click](${j.url})`.slice(0, 1024),
