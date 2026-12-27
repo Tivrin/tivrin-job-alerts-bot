@@ -16,7 +16,7 @@ Stream fresh, verified direct-employer roles from [**Tivrin**](https://tivrin.co
 
 <p>
   <a href="https://github.com/Tivrin/tivrin-job-alerts-bot/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Tivrin/tivrin-job-alerts-bot/ci.yml?label=Live%20E2E%20CI&style=for-the-badge" alt="CI Status" /></a>
-  <a href="https://tivrin.com/widgets"><img src="https://img.shields.io/badge/Live_Feeds-RSS_%7C_Atom_%7C_JSON-111111?style=for-the-badge&logoColor=FACC15" alt="RSS Atom JSON Feeds" /></a>
+  <a href="https://tivrin.com/widgets"><img src="https://img.shields.io/badge/Live_Feeds-RSS_%7C_Atom_%7C_JSON-111111?style=for-the-badge&logoColor=8FA2FF" alt="RSS Atom JSON Feeds" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=for-the-badge" alt="MIT License" /></a>
 </p>
 
